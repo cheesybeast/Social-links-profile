@@ -1,0 +1,132 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+:root {
+  --clr-primary-Green: hsl(75, 94%, 57%);
+  --clr-netural-White: hsl(0, 0%, 100%);
+  --clr-netural-Grey-700: hsl(0, 0%, 20%);
+  --clr-netural-Dark-Grey-800: hsl(0, 0%, 12%);
+  --clr-netural-Off-Black-900: hsl(0, 0%, 8%);
+
+  --ff: "Inter", sans-serif;
+}
+
+/* inter-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("/inter-v19-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  src: url("/inter-v19-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url("/inter-v19-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+body {
+  background-color: var(--clr-netural-Off-Black-900);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  background-color: var(--clr-netural-Dark-Grey-800);
+  max-width: 40rem;
+  padding: 1.2rem 3rem;
+  border-radius: 1rem;
+  margin: 2rem;
+}
+
+.container img {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 50%;
+  display: block;
+  margin-inline: auto;
+  margin-bottom: 1rem;
+}
+
+.container h1 {
+  font-size: 2.2rem;
+  color: var(--clr-netural-White);
+  text-align: center;
+}
+
+.container h1 span {
+  color: var(--clr-primary-Green);
+  display: block;
+  font-size: 1.2rem;
+  margin: 0.4rem 0 2.2rem;
+}
+
+.container p {
+  color: var(--clr-netural-White);
+  font-size: 1.2rem;
+}
+
+.container ul {
+  display: grid;
+  place-items: center;
+  gap: 1.4rem;
+  margin: 2rem 0 2.2rem;
+}
+
+.container li {
+  width: 100%;
+}
+
+.container ul li a {
+  background-color: var(--clr-netural-Grey-700);
+  display: block;
+  width: 100%;
+  padding: 1.4rem;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 0.8rem;
+  color: var(--clr-netural-White);
+  font-weight: 700;
+}
+
+.container ul li a:hover {
+  background-color: var(--clr-primary-Green);
+  color: var(--clr-netural-Off-Black-900);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: var(--clr-primary-Green);
+}
+.attribution a {
+  color: #fff;
+}
+
+ul {
+  list-style: none;
+}
